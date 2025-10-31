@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>google form</title>
+    <!-- linking css -->
+     <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="form">
+        <form action="/final" method="post">
+            <fieldset>
+            <legend>User details</legend>
+            <label>please entre your name:</label> 
+            <input type="text" name="name" id="name" autofocus>
+            <br><br>
+            <label>please entre your address:</label>
+            <textarea  name="address" id="address"></textarea>
+            <br><br>
+            <label >please entre your password</label>
+            <input type="password" name="password" id="password" >
+            <BR></BR>
+            <label>entre your age</label>
+             <input type="number" name="age" id="age" min="0">
+            <br><br>
+            <select name="gender" id="gender">
+                <option value="male">male</option>
+                <option value="female">female</option>
+            </select>
+            <br><br> 
+            <input type="submit" value="submit">
+            </fieldset>
+        </form>
+    </div>
+    <script src="./form.js"></script>
+</body>
+</html>
